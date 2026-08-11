@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GRA EcoCycle</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        
+        crossorigin=""
+    >
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="navbar">
+
+        <div class="brand">
+            <i class="bi bi-recycle"></i>
+
+            <div>
+                <span class="gra">GRA.</span>
+                <span>EcoCycle</span>
+            </div>
+        </div>
+
+        <button class="menuBtn" id="menuBtn">
+            <i class="bi bi-list"></i>
+        </button>
+
+        <nav>
+            <ul>
+
+                <li>
+                    <a href="#hero">Home</a>
+                </li>
+
+                <li>
+                    <a href="#features">Features</a>
+                </li>
+
+                <li>
+                    <a href="#how">How It Works</a>
+                </li>
+
+                <li>
+                    <a href="#impact">Impact</a>
+                </li>
+
+                <li>
+                    <a href="#recycling">Recycle</a>
+                </li>
+
+                <li>
+                    <a href="#contact">Contact</a>
+                </li>
+
+                <li>
+                    <a href="#how" class="start-btn">
+                        Get Started
+                    </a>
+                </li>
+
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+
+    <section id="hero">
+
+        <div class="hero-content">
+
+            <h1>
+                Recycle Today,<br>
+                Build a <span>Better<br>Tomorrow</span>
+            </h1>
+
+            <p>
+                Join GRA EcoCycle and turn your waste into rewards.<br>
+                Together, lets create a cleaner, greener Egypt.
+            </p>
+
+            <div class="btns">
+
+                <a href="#how" class="start-btn">
+                        Get Started
+                    </a>
+
+                <button class="btn2" id="learnMoreBtn">
+                    Learn More
+                    <i class="icon2 bi bi-play-circle-fill"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div class="hero-img">
+
+            <img
+                src="ChatGPT Image Aug 11, 2026, 04_08_51 PM.webp"
+                alt="GRA EcoCycle Planet"
+            >
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= STATS ================= -->
+
+    <section class="stats">
+
+        <div class="stat">
+
+            <i class="bi bi-people-fill"></i>
+
+            <div>
+                <h3>120K+</h3>
+                <p>Active Users</p>
+            </div>
+
+        </div>
+
+
+        <div class="stat">
+
+            <i class="bi bi-recycle"></i>
+
+            <div>
+                <h3>2.5M+</h3>
+                <p>KG Recycled</p>
+            </div>
+
+        </div>
+
+
+        <div class="stat">
+
+            <i class="bi bi-bullseye"></i>
+
+            <div>
+                <h3>850+</h3>
+                <p>Collection Points</p>
+            </div>
+
+        </div>
+
+
+        <div class="stat">
+
+            <i class="bi bi-tree-fill"></i>
+
+            <div>
+                <h3>500K+</h3>
+                <p>Rewards Redeemed</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FEATURES ================= -->
+
+    <section class="features" id="features">
+
+        <h4>FEATURES</h4>
+
+        <h2>
+            Every Thing you need in
+            <span>one app</span>
+        </h2>
+
+        <p>
+            GRA EcoCycle makes recycling easy, rewarding, and impactful.
+        </p>
+
+
+        <div class="boxes">
+
+            <div class="box">
+
+                <i class="bi bi-recycle"></i>
+
+                <h3>
+                    <span>
+                        Smart Waste<br>
+                        Scanner
+                    </span>
+                </h3>
+
+                <p>
+                    Scan and identify waste types instantly using AI technology.
+                </p>
+
+            </div>
+
+
+            <div class="box">
+
+                <i class="bi bi-gift-fill"></i>
+
+                <h3>
+                    <span>
+                        Earn Green Points
+                    </span>
+                </h3>
+
+                <p>
+                    Collect points for every recycled item and track your progress.
+                </p>
+
+            </div>
+
+
+            <div class="box">
+
+                <i class="bi bi-geo-alt-fill"></i>
+
+                <h3>
+                    <span>
+                        Find Collection Points
+                    </span>
+                </h3>
+
+                <p>
+                    Locate nearby recycling bins and centers easily.
+                </p>
+
+            </div>
+
+
+            <div class="box">
+
+                <i class="bi bi-trophy-fill"></i>
+
+                <h3>
+                    <span>
+                        Rewards & Badges
+                    </span>
+                </h3>
+
+                <p>
+                    Redeem exciting rewards and unlock badges as you grow.
+                </p>
+
+            </div>
+
+
+            <div class="box">
+
+                <i class="bi bi-graph-up-arrow"></i>
+
+                <h3>
+                    <span>
+                        Track Your Impact
+                    </span>
+                </h3>
+
+                <p>
+                    See how your actions contribute to a cleaner environment.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= HOW IT WORKS ================= -->
+
+    <section id="how">
+
+        <h4>HOW IT WORKS</h4>
+
+        <h2>
+            Recycle in
+            <span>4 Simple Steps</span>
+        </h2>
+
+        <p class="how-description">
+            From your home to the recycling center,
+            GRA guides you through the entire journey.
+        </p>
+
+
+        <div class="steps">
+
+            <div class="step">
+
+                <div class="step-icon">
+                    <i class="bi bi-qr-code-scan"></i>
+                </div>
+
+                <h3>
+                    <i class="bi bi-1-circle-fill"></i>
+                    Scan
+                </h3>
+
+                <p>
+                    Scan the type of waste.
+                </p>
+
+            </div>
+
+
+            <div class="step">
+
+                <div class="step-icon">
+                    <i class="bi bi-recycle"></i>
+                </div>
+
+                <h3>
+                    <i class="bi bi-2-circle-fill"></i>
+                    Recycle
+                </h3>
+
+                <p>
+                    Drop it at a nearby collection point.
+                </p>
+
+            </div>
+
+
+            <div class="step">
+
+                <div class="step-icon">
+                    <i class="bi bi-leaf-fill"></i>
+                </div>
+
+                <h3>
+                    <i class="bi bi-3-circle-fill"></i>
+                    Earn
+                </h3>
+
+                <p>
+                    Earn green points from your actions.
+                </p>
+
+            </div>
+
+
+            <div class="step">
+
+                <div class="step-icon">
+                    <i class="bi bi-gift-fill"></i>
+                </div>
+
+                <h3>
+                    <i class="bi bi-4-circle-fill"></i>
+                    Redeem
+                </h3>
+
+                <p>
+                    Redeem rewards and help the planet.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= MAP + MOBILE APP ================= -->
+
+    <section class="discover" id="rewards">
+
+        <div class="map-card">
+
+            <div class="card-content">
+
+                <small>LIVE MAP</small>
+
+                <h2>
+                    Find Nearest<br>
+                    Collection Points
+                </h2>
+
+                <p>
+                    Use the live map to find recycling
+                    bins and centers near you.
+                </p>
+
+                <button class="map-btn">
+                    Open Map
+                    <i class="bi bi-arrow-right-circle-fill"></i>
+                </button>
+
+            </div>
+
+            <div class="map-panel">
+                <div id="map" aria-label="Live recycling collection map"></div>
+                <div class="map-status" id="mapStatus">
+                    <i class="bi bi-geo-alt-fill"></i>
+                    <span>Choose a waste type, then find the nearest point.</span>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="phone-card">
+
+            <div class="phone-content">
+
+                <small>MOBILE APP</small>
+
+                <h2>
+                    Your Eco Partner<br>
+                    in Your Pocket
+                </h2>
+
+                <p>
+                    Download the GRA EcoCycle app
+                    and start making a difference today.
+                </p>
+
+                <div class="store-buttons">
+
+                    <div class="store">
+                        <i class="bi bi-apple"></i>
+
+                        <div>
+                            <span>Download on the</span>
+                            <strong>App Store</strong>
+                        </div>
+                    </div>
+
+
+                    <div class="store">
+
+                        <i class="bi bi-google-play"></i>
+
+                        <div>
+                            <span>GET IT ON</span>
+                            <strong>Google Play</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <img
+                class="phone-image"
+                src="Phone.webp" loading="lazy"
+                alt="GRA EcoCycle Mobile App"
+            >
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= WASTE SELECTION + POINTS ================= -->
+
+    <section class="recycling" id="recycling">
+
+        <div class="section-heading">
+            <small>YOUR RECYCLING JOURNEY</small>
+            <h2>Choose Waste. <span>Earn Points.</span></h2>
+            <p>Select what you have recycled and GRA will calculate your points and guide you to a suitable collection point.</p>
+        </div>
+
+        <div class="recycling-grid">
+
+            <div class="waste-card">
+                <div class="waste-head">
+                    <div>
+                        <small>STEP 01</small>
+                        <h3>Select your waste</h3>
+                    </div>
+                    <i class="bi bi-recycle"></i>
+                </div>
+
+                <div class="waste-options" id="wasteOptions">
+                    <button class="waste-option" data-type="plastic" data-points="20">
+                        <i class="bi bi-cup-straw"></i><span>Plastic</span><b>+20</b>
+                    </button>
+                    <button class="waste-option" data-type="paper" data-points="15">
+                        <i class="bi bi-file-earmark-text"></i><span>Paper</span><b>+15</b>
+                    </button>
+                    <button class="waste-option" data-type="metal" data-points="25">
+                        <i class="bi bi-box-seam"></i><span>Metal</span><b>+25</b>
+                    </button>
+                    <button class="waste-option" data-type="organic" data-points="10">
+                        <i class="bi bi-flower1"></i><span>Organic</span><b>+10</b>
+                    </button>
+                </div>
+
+                <div class="quantity-row">
+                    <label for="wasteQuantity">Quantity (items)</label>
+                    <div class="quantity-control">
+                        <button id="minusQty" type="button">−</button>
+                        <input id="wasteQuantity" type="number" min="1" max="50" value="1">
+                        <button id="plusQty" type="button">+</button>
+                    </div>
+                </div>
+
+                <button class="primary-action" id="calculatePoints" type="button">
+                    Calculate Points <i class="bi bi-arrow-right"></i>
+                </button>
+            </div>
+
+            <div class="points-card">
+                <div class="points-glow"></div>
+                <small>YOUR GREEN SCORE</small>
+                <div class="score-ring">
+                    <div>
+                        <strong id="pointsValue">0</strong>
+                        <span>GRA Points</span>
+                    </div>
+                </div>
+                <p id="pointsMessage">Select a waste type to start earning.</p>
+                <div class="mini-progress"><span id="pointsProgress"></span></div>
+                <div class="points-meta">
+                    <span><i class="bi bi-leaf-fill"></i> Keep recycling</span>
+                    <span id="pointsTotal">0 total</span>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= IMPACT ================= -->
+
+    <section class="impact" id="impact">
+
+        <div class="impact-content">
+
+            <small>OUR IMPACT</small>
+
+            <h2>
+                Small Actions, Big Impact
+            </h2>
+
+
+            <div class="impact-stats">
+
+                <div class="impact-stat">
+
+                    <i class="bi bi-recycle"></i>
+
+                    <strong>1.2M+</strong>
+
+                    <span>
+                        KG Waste Recycled
+                    </span>
+
+                </div>
+
+
+                <div class="impact-stat">
+
+                    <i class="bi bi-cloud-haze2-fill"></i>
+
+                    <strong>950K+</strong>
+
+                    <span>
+                        CO₂ Emissions Saved
+                    </span>
+
+                </div>
+
+
+                <div class="impact-stat">
+
+                    <i class="bi bi-tree-fill"></i>
+
+                    <strong>75K+</strong>
+
+                    <span>
+                        Trees Equivalent
+                        Planted
+                    </span>
+
+                </div>
+
+
+                <div class="impact-stat">
+
+                    <i class="bi bi-people-fill"></i>
+
+                    <strong>120+</strong>
+
+                    <span>
+                        Communities
+                        Impacted
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="impact-image">
+
+            <img
+                src="Hand.webp" loading="lazy"
+                alt="Planting for the environment"
+                onerror="this.style.display='none'"
+            >
+
+        </div>
+
+
+        <div class="goal-card">
+
+            <h4>
+                Help us reach<br>
+                the goal
+            </h4>
+
+            <div class="progress-circle">
+                <span>80%</span>
+            </div>
+
+            <div>
+                <strong>2M</strong>
+                <span>KG</span>
+
+                <small>
+                    By End of 2025
+                </small>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer id="contact">
+
+        <div class="footer-main">
+
+
+            <div class="footer-brand">
+
+                <div class="footer-logo">
+
+                    <i class="bi bi-recycle"></i>
+
+                    <div>
+                        <strong>GRA</strong>
+                        <span>EcoCycle</span>
+                    </div>
+
+                </div>
+
+                <p>
+                    Building a sustainable future
+                    together. Every action counts.
+                </p>
+
+
+                <div class="socials">
+
+                    <a href="#">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="bi bi-twitter-x"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Quick Links</h4>
+
+                <a href="#hero">Home</a>
+                <a href="#features">Features</a>
+                <a href="#how">How It Works</a>
+                <a href="#rewards">Rewards</a>
+                <a href="#impact">Impact</a>
+                <a href="#about">About Us</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Support</h4>
+
+                <a href="#">FAQ</a>
+                <a href="#">Contact Us</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+
+            </div>
+
+
+            <div class="footer-column" id="about">
+
+                <h4>Contact Us</h4>
+
+                <span>
+                    <i class="bi bi-envelope"></i>
+                    info@ecocycle.gra.eg
+                </span>
+
+                <span>
+                    <i class="bi bi-telephone"></i>
+                    +20 100 123 4567
+                </span>
+
+                <span>
+                    <i class="bi bi-geo-alt"></i>
+                    Cairo, Egypt
+                </span>
+
+            </div>
+
+
+            <div class="footer-newsletter">
+
+                <h4>Newsletter</h4>
+
+                <p>
+                    Subscribe to get updates about our
+                    impact and rewards.
+                </p>
+
+                <form id="newsletterForm">
+
+                    <input
+                        type="email"
+                        id="newsletterEmail"
+                        placeholder="Your email"
+                        required
+                    >
+
+                    <button type="submit">
+                        Subscribe
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>
+                © 2026 GRA EcoCycle. All rights reserved.
+            </span>
+
+            <i class="bi bi-leaf-fill"></i>
+
+        </div>
+
+    </footer>
+
+
+    <script src="app.js" defer></script>
+
+</body>
+
+</html>
